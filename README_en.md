@@ -24,6 +24,24 @@
 
 ---
 
+## Development Setup
+
+1. Install [`uv`](https://github.com/astral-sh/uv) (faster alternative to `pip`):
+   ```bash
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   ```
+
+2. Set up the environment:
+   ```bash
+   uv venv .venv
+   source .venv/bin/activate  # Linux/macOS
+   ```
+
+3. Install dependencies:
+   ```bash
+   uv pip install -r requirements.txt
+   ```
+
 ## 🎯 Project Introduction
 
 > &emsp;&emsp;*Many friends felt unsatisfied after reading the Datawhale open-source project: [self-llm Open Source Large Model Usage Guide](https://github.com/datawhalechina/self-llm), wanting to deeply understand the principles and training processes of large language models. Therefore, we (Datawhale) decided to launch the "Happy-LLM" project, aiming to help everyone deeply understand the principles and training processes of large language models.*

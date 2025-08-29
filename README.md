@@ -29,6 +29,24 @@
 
 ---
 
+## Development Setup
+
+1. Install [`uv`](https://github.com/astral-sh/uv) (faster alternative to `pip`):
+   ```bash
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   ```
+
+2. Set up the environment:
+   ```bash
+   uv venv .venv
+   source .venv/bin/activate  # Linux/macOS
+   ```
+
+3. Install dependencies:
+   ```bash
+   uv pip install -r requirements.txt
+   ```
+
 ## 🎯 项目介绍
 
 > &emsp;&emsp;*很多小伙伴在看完 Datawhale开源项目： [self-llm 开源大模型食用指南](https://github.com/datawhalechina/self-llm) 后，感觉意犹未尽，想要深入了解大语言模型的原理和训练过程。于是我们（Datawhale）决定推出《Happy-LLM》项目，旨在帮助大家深入理解大语言模型的原理和训练过程。*
